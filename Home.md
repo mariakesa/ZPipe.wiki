@@ -2,7 +2,7 @@ Welcome to the ZPipe wiki!
 
 # The Philosophy of ZPipe
 
-ZPipe is opinionated. Its design and implementation is based on a philosophy and a vision of universal, useful and transparent scientific software.
+ZPipe is opinionated. Its design and implementation is based on a philosophy and a vision for useful and transparent scientific software.
 
 Here are these philosophical principles.
 
